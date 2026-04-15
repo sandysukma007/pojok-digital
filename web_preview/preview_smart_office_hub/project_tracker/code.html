@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Tracker | Architectural Intranet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#dfeaef",
+                        "on-tertiary-fixed-variant": "#5c5672",
+                        "tertiary": "#615b77",
+                        "surface-dim": "#ccdde4",
+                        "inverse-primary": "#8ebbfe",
+                        "error-dim": "#4e0309",
+                        "error": "#9f403d",
+                        "secondary-fixed": "#cbe7f5",
+                        "surface-container-low": "#eff4f7",
+                        "tertiary-dim": "#554f6b",
+                        "on-error": "#fff7f6",
+                        "inverse-surface": "#0b0f10",
+                        "primary-container": "#d5e3ff",
+                        "surface-container-highest": "#d7e5eb",
+                        "outline-variant": "#a7b4ba",
+                        "surface-variant": "#d7e5eb",
+                        "on-tertiary-container": "#524c68",
+                        "tertiary-container": "#e3dbfd",
+                        "on-surface-variant": "#546166",
+                        "background": "#f7fafc",
+                        "surface-bright": "#f7fafc",
+                        "tertiary-fixed": "#e3dbfd",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#cbe7f5",
+                        "error-container": "#fe8983",
+                        "on-error-container": "#752121",
+                        "on-surface": "#283439",
+                        "outline": "#707d82",
+                        "on-secondary-fixed": "#29434e",
+                        "on-tertiary": "#fcf7ff",
+                        "on-secondary-container": "#3c5561",
+                        "surface-tint": "#2f5f9c",
+                        "surface": "#f7fafc",
+                        "secondary-dim": "#3d5762",
+                        "on-primary-container": "#1f528f",
+                        "on-secondary-fixed-variant": "#455f6b",
+                        "primary-dim": "#20538f",
+                        "secondary": "#49636f",
+                        "primary-fixed": "#d5e3ff",
+                        "on-background": "#283439",
+                        "surface-container": "#e7eff3",
+                        "primary": "#2f5f9c",
+                        "on-tertiary-fixed": "#3f3a54",
+                        "tertiary-fixed-dim": "#d5cdee",
+                        "on-secondary": "#f2faff",
+                        "secondary-fixed-dim": "#bdd9e6",
+                        "on-primary-fixed": "#004079",
+                        "on-primary-fixed-variant": "#2c5c99",
+                        "on-primary": "#f6f7ff",
+                        "primary-fixed-dim": "#bed6ff",
+                        "inverse-on-surface": "#9a9d9f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-manrope { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-[#eff4f7] dark:bg-slate-800 flex flex-col h-full py-8 pl-4 z-50">
+<div class="mb-10 px-4">
+<div class="flex items-center gap-3 mb-1">
+<img alt="Corporate Logo" class="w-8 h-8 rounded-lg" data-alt="Minimalist geometric architectural logo in navy blue on a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQJgJyRFkI2XYh8JlmTeQuAY9OvHOtxoC-VDcOIuUh_tDx48y-3bmFASo8h8a7EAdwiDXZYtHWu7aQv53NY7mFy2KRZ6CYPjXug59FWH150-b6Pl_roeOwFK2AzGCxyloFDoJfNCAPfUDA4pnTi7qHokdt76LYGW4LYnQlCnSeogyctc8KNZwVPKKxSagqfRf9luZtD4Nj09FiyA0t50i8WmwJYacjZdWFjrAwCwa7FuQ2noS3RZInDUF0PSnLe6rvKuJLXOh8Kos"/>
+<span class="text-lg font-extrabold text-[#2f5f9c] dark:text-blue-300 tracking-tight">Editorial</span>
+</div>
+<p class="font-manrope text-[10px] font-medium uppercase tracking-widest text-slate-400">Executive Portal</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-4 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-4 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Directory</span>
+</a>
+<a class="flex items-center gap-4 text-[#0052CC] dark:text-blue-400 bg-white dark:bg-slate-900 rounded-l-full py-3 pl-6 font-bold font-manrope text-sm uppercase tracking-widest translate-x-0" href="#">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+<span>Project Tracker</span>
+</a>
+<a class="flex items-center gap-4 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="library_books">library_books</span>
+<span>Knowledge Base</span>
+</a>
+<a class="flex items-center gap-4 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span>HR Portal</span>
+</a>
+</nav>
+<div class="mt-auto px-4 space-y-6">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center gap-2 scale-100 active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span>New Request</span>
+</button>
+<div class="space-y-1">
+<a class="flex items-center gap-4 text-slate-500 py-2 hover:text-[#0052CC] transition-colors font-manrope text-xs font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-4 text-slate-500 py-2 hover:text-[#0052CC] transition-colors font-manrope text-xs font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 z-40 w-[calc(100%-16rem)] bg-[#f7fafc]/80 dark:bg-slate-900/80 backdrop-blur-xl flex justify-between items-center px-8 h-20">
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96">
+<span class="material-symbols-outlined text-outline mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-body" placeholder="Search projects..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<button class="text-sm font-manrope font-semibold text-[#0052CC] hover:underline">Support</button>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant/30"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-sm font-bold font-manrope leading-none">Marcus Thorne</p>
+<p class="text-[10px] text-on-surface-variant font-medium uppercase tracking-tighter">Chief Architect</p>
+</div>
+<img alt="Executive User Profile" class="w-10 h-10 rounded-full ring-2 ring-white" data-alt="Professional headshot of a mature executive male with glasses and sharp attire in a modern studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjcfQkXvqpRvAbLi8yiQp8alosSXdMAKt44kH8IpPaOoCFEf-aZJhdFE6mPPoMuryA_0W13sCgXwuPbuXj10O8fSu1AuJCxW1R3jYV5bpFkz3Rkq-1aLin5hq385PyHqPH3K8jituiRopjdZPJFfr2tsIXmwT-k6ChjAwaY2_v3S-BT1496nNrg3jAXJzdWChleqilw9Z38ZSQUKncq0MzXgtXsVZkgLsIO7WDn16vpTmFxAuR8a2wPmSHYBSLzJKW99puBgOy_wg"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 min-h-screen px-8 pb-12">
+<!-- Dashboard Header -->
+<div class="flex items-end justify-between mb-10">
+<div>
+<h1 class="text-5xl font-black font-headline tracking-tighter text-on-surface mb-2">Project Tracker</h1>
+<p class="text-secondary font-medium font-body flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+                    Overseeing 12 active architectural developments
+                </p>
+</div>
+<div class="flex gap-3">
+<div class="flex -space-x-2">
+<img alt="Team" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="Portrait of a female architect in a white office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE86_0yhnH7EGPMQVxnQiDKW4GgeGTnAbjzeUBVETwOgHWXDmfHj_iaR4tk_o42bgb5IhGwk6ZRT2LAmDgtIsdTPO14ZeNiiDJYmwWxvO7jGpWf0gme3VP4AQ_fCACm3M2AggBLC7JOYloX5yZfP5qvWT66fFn2YBELWBPj9D6SZqRb2TYrVEWbn6GFVoJ4l2Uo0IdIjz6MuW94uLgP_iN_MlOVlzZoSj_09H3_M5ijjwFn_SzTBiZH8BkJKQYywCI8rO5A-T-QJs"/>
+<img alt="Team" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="Portrait of a male structural engineer with a hard hat in an office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3apGh2rR7UZnNPq0uOfNbstkXqv_RfQgyrmMzEsQTcvUhKBYVTK5wc2ybcEyOxjykebzLEZ3GAhwSHplpKDqZOkFT8zu7RwqSO7SQs-8dKbuUbbfAUhOc7fMxUo_AgDktU2DNa-_fzIfeBCCiZRUhlqUkqd66veSPQAFMTQlW6x1vGwAcFINRa0Wg3XDJlBoSCoe9UTAMy8bP2r7slzuURHao4G5gtT53bfpFqO4rfQVWym3JxLta0AFBrySyCxbNWu3qmpPihHc"/>
+<img alt="Team" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="Close up portrait of a smiling young professional woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC__rpKOylnL5bpfvJ1x0ayWkhfzUf03lAfzzEnw4_5c_4OJ4R4x939Jf0HYbnA0lLwIk6tiFN3z7WQ0xOzuTzWNxeNVmVim_5KFzIn_sMmxm2Fy-T4UgfR6IjQ-ZKE9MZeHW_ZQKJJ7mxYkmdt1uNGsu-g2ykIQwudq8tSXgN4iUi8DMPsiZdEoMfrxg_rzBClEoSTIlPnAMbspby5lquHylnzDzjXvsJ8D8mpPg_OgPthmwWRbhJk_WqpXQhCQz9Sgr66-MLcVp8"/>
+<div class="w-10 h-10 rounded-full border-2 border-surface bg-primary-container text-on-primary-container flex items-center justify-center text-xs font-bold font-manrope">+8</div>
+</div>
+</div>
+</div>
+<!-- Kanban Board -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+<!-- To Do Column -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between px-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+<h2 class="font-manrope text-xs font-black uppercase tracking-widest text-on-surface-variant">Pending Phase</h2>
+</div>
+<span class="text-[10px] font-bold bg-surface-container-high px-2 py-0.5 rounded-full text-on-surface-variant">03</span>
+</div>
+<!-- Task Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm hover:translate-y-[-4px] transition-all cursor-grab active:cursor-grabbing border border-transparent hover:border-primary-container">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary bg-primary-container px-2 py-1 rounded-lg">High Priority</span>
+<button class="material-symbols-outlined text-outline-variant" data-icon="more_horiz">more_horiz</button>
+</div>
+<h3 class="font-manrope text-lg font-bold leading-tight mb-2">Marina Bay Redevelopment</h3>
+<p class="text-sm text-secondary font-body line-clamp-2 mb-6">Initial schematic design phase and site survey analysis for phase 2 expansion.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="text-[11px] font-bold">24 OCT 2024</span>
+</div>
+<img alt="Assignee" class="w-7 h-7 rounded-full" data-alt="Headshot of a professional Asian woman with short hair in a bright office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw2iahXJ2UuFmR2L9L6F-uFdCE7eSqW2RN0RqHLJxlF_JBKiUNyuqVO9uKGODY-f3KFGoTQJGZdqZKf2IuIMkxL4Pbs8P8RjRoJTsvT9yiCo_GF3OUn6eBRDtZJljfGTlZIuseTrVfzCKv-xDuKA684jRG8sE-0lrUTyw_WflTkJmhSZ12XcLtmSqmqW_CKLFLoCxhswiJQjxSmZtkqSyG2MqebLW19f9uuhttAan217-1U9Xsy8WWjlb66y7mxFjpZL29tiXzKdc"/>
+</div>
+</div>
+<!-- Task Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm hover:translate-y-[-4px] transition-all cursor-grab active:cursor-grabbing">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary bg-secondary-container px-2 py-1 rounded-lg">Feasibility</span>
+<button class="material-symbols-outlined text-outline-variant" data-icon="more_horiz">more_horiz</button>
+</div>
+<h3 class="font-manrope text-lg font-bold leading-tight mb-2">Central Park Pavilion</h3>
+<p class="text-sm text-secondary font-body line-clamp-2 mb-6">Sustainable material sourcing for the main structural glass dome.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="text-[11px] font-bold">02 NOV 2024</span>
+</div>
+<img alt="Assignee" class="w-7 h-7 rounded-full" data-alt="Professional portrait of a young male architect in a denim shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV6lvDvlSK5ADHK6gLh3b1wn_Av-9HmYAteXPpVp_PJd9aQC-R5Gh0KiY5AkVdMTmL7Lu9YCNmT5VKelNPchrAU0bap96_vVn13s57hUM-ggnBTa-eSQs3KvnAN3n6dwSI-qBOG_zJgxgOvD9PwS6rjQ5Q2JjFy74liB6uDVk6KYkA2bOWqNA52IWUqADn6OoSDFi7qyJA_z7RdFfH5oRj8WAqac0yL2rKhcybQz4xoMvQr7_XSfL6XqeYETAJTYeIeVvQuaOBKWs"/>
+</div>
+</div>
+</div>
+<!-- In Progress Column -->
+<div class="flex flex-col gap-6 bg-surface-container-low rounded-full p-2 pb-6">
+<div class="flex items-center justify-between px-4 pt-4">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<h2 class="font-manrope text-xs font-black uppercase tracking-widest text-primary">In Construction</h2>
+</div>
+<span class="text-[10px] font-bold bg-primary text-on-primary px-2 py-0.5 rounded-full">05</span>
+</div>
+<!-- Task Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-md hover:shadow-lg transition-all cursor-grab active:cursor-grabbing border-l-4 border-primary">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-tertiary-container bg-tertiary-container px-2 py-1 rounded-lg">Design Review</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant" data-icon="more_horiz">more_horiz</button>
+</div>
+<h3 class="font-manrope text-lg font-bold leading-tight mb-2">The Zenith Skyscraper</h3>
+<p class="text-sm text-secondary font-body line-clamp-2 mb-4">Finalizing HVAC integration for the 45th-floor sky garden and atrium.</p>
+<!-- Progress Bar -->
+<div class="mb-6">
+<div class="flex justify-between text-[10px] font-bold mb-1 uppercase tracking-tighter">
+<span>Integration Progress</span>
+<span>75%</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[75%] rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="text-[11px] font-bold">TODAY</span>
+</div>
+<div class="flex -space-x-1">
+<img alt="Assignee" class="w-7 h-7 rounded-full border-2 border-surface" data-alt="Portrait of a focused professional woman with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqIZiF5mUgB8dq90IoTLIsZvatD33exQFFfY3vmd4u7LJge3ACiLdzGCSNhaHAkNWPdaE0crYvNW_tu9luMbD3joGubhYmEUjEkJ84K2vKVaIBRRG5XYxT0Jrpt9YEtiLH2EiZ9kYNVLYCPDQPXyKvTzJ9Y0Lc_YDW9aKVOmMZrJObuliQ7cq5CWZvW5YDy1Tjz5Zi--O9iNi3qNF80madLZZPFAr0cphw8HuS0PGCQAP0BIrgR2u8V07JontgAjMZlzBqV2cGaQM"/>
+<img alt="Assignee" class="w-7 h-7 rounded-full border-2 border-surface" data-alt="Headshot of a creative male designer with a short beard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF52HZ62ptjlJJMou2YzZVIWkkDzonbCGNHnUjlsK-3N3e_BZj9bIdz6-0KIbi-1e1_6rs2Difq9Zljq4xjkgyl5liiSCLiayfahUmONsn5zrlICwiZ6lyHzyy_x2w4CEOdQNZ441jShVKHPdnsoRrrefLWkwTYXmUVYP6mmY_sFhbhaeNoZvWnl0pD5_2fHuwV6arPuApV2K-a9h3wAEZwlGNBBvMxLBoYAkIzVyG2lKOy5FOYIlBZoOIsHdpH9Yrd7DQ8S6MVy0"/>
+</div>
+</div>
+</div>
+<!-- Task Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm hover:translate-y-[-4px] transition-all cursor-grab active:cursor-grabbing">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-error bg-error-container px-2 py-1 rounded-lg">Delayed</span>
+<button class="material-symbols-outlined text-outline-variant" data-icon="more_horiz">more_horiz</button>
+</div>
+<h3 class="font-manrope text-lg font-bold leading-tight mb-2">Riverfront Villas</h3>
+<p class="text-sm text-secondary font-body line-clamp-2 mb-6">Foundation stability testing delayed due to unforeseen weather conditions.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-error">
+<span class="material-symbols-outlined text-sm" data-icon="warning">warning</span>
+<span class="text-[11px] font-bold">12 OCT 2024</span>
+</div>
+<img alt="Assignee" class="w-7 h-7 rounded-full" data-alt="Professional profile photo of a senior male engineer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCqmaCF8FEjtMlRCkJIMfydyOJUAXKfz3vc6TOOXtVYWnhlppnhXffvPuLhHyoPbdEla0oHLeRYXtVe7Fn1ktWJQU_e7je6lxH4h8mFB-VfP5ImwERzYY4InHv04fBEvy1PCgqIfirG1RuH42PHahQwAS71LYrOdy5ibX8yRH5hMd0LUkVZeIA9FpqQDZLaxrEwGQAmq0D5P991llCnq9TckJKmWvUscxrmsmcLxD1ftlNQoj-hvqae0yuP74M14gwVPSr-1NQtfI"/>
+</div>
+</div>
+</div>
+<!-- Done Column -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between px-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<h2 class="font-manrope text-xs font-black uppercase tracking-widest text-on-surface-variant">Handed Over</h2>
+</div>
+<span class="text-[10px] font-bold bg-surface-container-high px-2 py-0.5 rounded-full text-on-surface-variant">142</span>
+</div>
+<!-- Task Card 5 -->
+<div class="bg-surface-container-lowest/60 p-6 rounded-full border border-surface-container opacity-80">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg">Completed</span>
+<span class="material-symbols-outlined text-emerald-500" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h3 class="font-manrope text-lg font-bold leading-tight mb-2 line-through text-on-surface-variant">Library Extension</h3>
+<p class="text-sm text-on-surface-variant/60 font-body mb-6">Certificate of occupancy issued and keys handed to the university board.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-on-surface-variant/60">
+<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+<span class="text-[11px] font-bold">15 SEP 2024</span>
+</div>
+<img alt="Assignee" class="w-7 h-7 rounded-full grayscale" data-alt="Black and white professional headshot of a female executive" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR3_whA78_nM-gG39f_vpJ14VKYgJSFTtIFTLC6L1SWPMRunONBm4LmL9UT18L-ttLWjulaBKZn2iwV5wE6ZB8e_rUCo3OHlv7rzDvMVkzayxOhkwEy4rrOxQchEvp-ZTEnAcm7y9wpJ2omwhDeYuAKJPRj1XVE96RHdCndzFPKJEmkhObb68WsnrQ0J_A6jMM4KzFWrZqpCd57i3waxOBDlYSLWJDmKHTqVcGBRqISs9-oS8-sU1WZ9PMM3hfVKn-RYQHY1B7hiA"/>
+</div>
+</div>
+<!-- Newsletter/Widget Asymmetry -->
+<div class="bg-primary text-on-primary p-8 rounded-[2rem] shadow-xl relative overflow-hidden mt-4 group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-white/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700"></div>
+<h3 class="font-manrope text-2xl font-black mb-4 relative z-10 leading-tight">Weekly Audit Report</h3>
+<p class="text-sm text-primary-container mb-6 relative z-10 font-body">Download the executive summary for Q3 project velocity and resource allocation.</p>
+<button class="bg-white text-primary px-6 py-3 rounded-xl font-bold text-sm flex items-center gap-2 relative z-10 hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+                        Get Report (PDF)
+                    </button>
+</div>
+</div>
+</div>
+<!-- Project Overview Table (Asymmetric Layout 70/30) -->
+<div class="mt-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-8">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-black font-headline tracking-tighter">Timeline Analysis</h2>
+<button class="text-xs font-bold uppercase tracking-widest text-primary flex items-center gap-1">
+                        View Detailed Gantt <span class="material-symbols-outlined text-xs" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-full overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="text-on-surface-variant/60 border-b border-outline-variant/10">
+<th class="py-6 px-8 text-[10px] font-black uppercase tracking-widest font-label">Project Name</th>
+<th class="py-6 px-4 text-[10px] font-black uppercase tracking-widest font-label">Lead Architect</th>
+<th class="py-6 px-4 text-[10px] font-black uppercase tracking-widest font-label">Timeline Status</th>
+<th class="py-6 px-8 text-right text-[10px] font-black uppercase tracking-widest font-label">Action</th>
+</tr>
+</thead>
+<tbody class="text-sm font-body">
+<tr class="hover:bg-surface-container-highest transition-colors">
+<td class="py-5 px-8 font-bold text-on-surface">Oslo Opera House Refurb</td>
+<td class="py-5 px-4 text-secondary">Elias Sørensen</td>
+<td class="py-5 px-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span>On Track</span>
+</div>
+</td>
+<td class="py-5 px-8 text-right">
+<button class="material-symbols-outlined text-outline" data-icon="open_in_new">open_in_new</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-highest transition-colors">
+<td class="py-5 px-8 font-bold text-on-surface">Tokyo Vertical Garden</td>
+<td class="py-5 px-4 text-secondary">Akira Sato</td>
+<td class="py-5 px-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-amber-400"></span>
+<span>In Review</span>
+</div>
+</td>
+<td class="py-5 px-8 text-right">
+<button class="material-symbols-outlined text-outline" data-icon="open_in_new">open_in_new</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-highest transition-colors">
+<td class="py-5 px-8 font-bold text-on-surface">Desert Mirage Resort</td>
+<td class="py-5 px-4 text-secondary">Sarah Al-Farsi</td>
+<td class="py-5 px-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Accelerated</span>
+</div>
+</td>
+<td class="py-5 px-8 text-right">
+<button class="material-symbols-outlined text-outline" data-icon="open_in_new">open_in_new</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Side Widgets -->
+<div class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container p-8 rounded-full">
+<h3 class="font-manrope text-xs font-black uppercase tracking-widest text-on-surface-variant mb-6">Upcoming Milestones</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl flex flex-col items-center justify-center border border-outline-variant/20">
+<span class="text-[10px] font-bold text-primary uppercase">Oct</span>
+<span class="text-lg font-black leading-none">18</span>
+</div>
+<div>
+<p class="text-sm font-bold font-manrope">Planning Approval</p>
+<p class="text-xs text-secondary">Marina Bay Phase 1</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl flex flex-col items-center justify-center border border-outline-variant/20">
+<span class="text-[10px] font-bold text-primary uppercase">Oct</span>
+<span class="text-lg font-black leading-none">21</span>
+</div>
+<div>
+<p class="text-sm font-bold font-manrope">Tender Opening</p>
+<p class="text-xs text-secondary">Zenith Sky Lounge</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl flex flex-col items-center justify-center border border-outline-variant/20 opacity-50">
+<span class="text-[10px] font-bold text-primary uppercase">Oct</span>
+<span class="text-lg font-black leading-none">24</span>
+</div>
+<div>
+<p class="text-sm font-bold font-manrope">Site Visit</p>
+<p class="text-xs text-secondary">Riverfront Site A</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Glassmorphism Metric -->
+<div class="relative rounded-full p-8 bg-white/40 backdrop-blur-xl border border-white/20 shadow-2xl overflow-hidden">
+<div class="absolute -bottom-10 -left-10 w-32 h-32 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<p class="text-[10px] font-black uppercase tracking-[0.2em] text-primary mb-2">Efficiency Rating</p>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-black font-headline tracking-tighter">94.2</span>
+<span class="text-xl font-bold text-emerald-500 font-manrope">%</span>
+</div>
+<p class="text-xs text-secondary mt-4 leading-relaxed font-body">Your team is performing <span class="text-primary font-bold">12% better</span> than the quarterly benchmark.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

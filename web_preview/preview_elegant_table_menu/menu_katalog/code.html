@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Table 12 - Digital Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-bright": "#fcf9f4",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-secondary-fixed-variant": "#474747",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "inverse-primary": "#e9c176",
+                    "secondary-fixed": "#e4e2e1",
+                    "surface-container-high": "#ebe8e3",
+                    "surface": "#fcf9f4",
+                    "primary-fixed": "#ffdea5",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#261900",
+                    "surface-tint": "#775a19",
+                    "secondary-container": "#e4e2e1",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "primary-fixed-dim": "#e9c176",
+                    "surface-container-highest": "#e5e2dd",
+                    "primary": "#775a19",
+                    "tertiary-container": "#c5a129",
+                    "tertiary": "#735c00",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#493900",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#d1c5b4",
+                    "surface-dim": "#dcdad5",
+                    "on-tertiary-fixed": "#241a00",
+                    "outline": "#7f7667",
+                    "surface-container-low": "#f6f3ee",
+                    "on-background": "#1c1c19",
+                    "on-surface": "#1c1c19",
+                    "on-surface-variant": "#4e4639",
+                    "surface-container": "#f0ede8",
+                    "surface-variant": "#e5e2dd",
+                    "secondary": "#5f5e5e",
+                    "primary-container": "#c5a059",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#f3f0eb",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "background": "#fcf9f4",
+                    "on-secondary-container": "#656464",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#31302d",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#4e3700"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-noto-serif { font-family: 'Noto Serif', serif; }
+      .font-plus-jakarta-sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#fcf9f4] dark:bg-[#1c1c19] flex justify-between items-center px-6 w-full h-16 fixed top-0 z-50 bg-[#f6f3ee] dark:bg-[#31302d]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#c5a059]" data-icon="restaurant">restaurant</span>
+<h1 class="text-xl font-bold font-noto-serif text-[#775a19] dark:text-[#c5a059]">Table 12</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#c5a059]" data-icon="info">info</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-4xl mx-auto">
+<!-- Hero Section / Welcome -->
+<section class="mb-10">
+<p class="font-label text-tertiary font-semibold tracking-wider mb-2">SELAMAT DATANG</p>
+<h2 class="font-headline text-4xl text-on-surface leading-tight">Pilih Menu Hari Ini</h2>
+</section>
+<!-- Category Filter Chips -->
+<div class="flex gap-4 mb-10 overflow-x-auto pb-4 no-scrollbar">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-semibold whitespace-nowrap shadow-lg scale-95 duration-150">
+                Semua
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-8 py-3 rounded-full font-semibold whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Appetizer
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-8 py-3 rounded-full font-semibold whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Main Course
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-8 py-3 rounded-full font-semibold whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Drinks
+            </button>
+</div>
+<!-- Bento Grid Catalog -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Item 1: Appetizer (Asymmetric) -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden flex flex-col group border border-outline-variant/10">
+<div class="relative h-64 overflow-hidden">
+<img alt="Gourmet Appetizer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of fresh bruschetta with vibrant red tomatoes and basil on crusty bread with balsamic glaze drizzle and soft side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApDsrn9zP6R8QsJSl7nI3ImEkNEMa6b3puTA3t-SK0qCuItf4UkU97cU5PFIBByvB4nMlTVkgUPP6w9iqm1nScvxjdGEjqe7U_9qrIvoDB81fMzRLvjyz8JIE4dSMTeHU3dEQY3oGthCyfruvvmE_x_iNfiSx-liBqUGtHQ7hzUsAdO0viUrra_-QE99PE7yooFqwtxgVZsNP-KAWhk8hgWS82eeQSSySHrru-Ea-POWs1X1KnrQzvuKDNNfaTc-WEWuLOXZPjuaM"/>
+<span class="absolute top-4 left-4 bg-white/90 backdrop-blur text-primary px-4 py-1 rounded-full font-bold text-sm">Appetizer</span>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-on-surface">Truffle Arancini</h3>
+<span class="text-xl font-bold text-primary">Rp 85k</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6">Bola nasi khas Italia dengan isian keju mozarella cair dan aroma jamur truffle yang mewah.</p>
+<button class="w-full h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full font-bold flex items-center justify-center gap-2 shadow-md hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                        Tambah ke Pesanan
+                    </button>
+</div>
+</div>
+<!-- Item 2: Main Course -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden flex flex-col group border border-outline-variant/10">
+<div class="relative h-64 overflow-hidden">
+<img alt="Signature Main Course" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Exquisite plate of medium-rare steak with micro-greens and mashed potatoes served on premium ceramic plate with dramatic moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-5o80E9L7VQXU9FkIPl2y5A4E6e0LeKU8qwfv6bnNJ2F4KIqjJxRRPzmO1F8-rqbIYgpHztGwzOu_bjsNrRwHkPXoZngL-QwXH5Wgqu2-1lddCxN3t7hxJKsjSnApPRYa3_eQ6x1sshDBbVxlobnU7iykubpG0L0l2N9f99MSw9F3gqnAXPXBEtR4T61vwcC9GC6w7LtJYq5AAzxyJDG_qE0XxWI_hk4VEzcF7yRgRgMwZ_0rZoY_fIvdr-q-OvLJGlpLY8rmMI"/>
+<span class="absolute top-4 left-4 bg-white/90 backdrop-blur text-primary px-4 py-1 rounded-full font-bold text-sm">Main Course</span>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-on-surface">Wagyu MB5 Steak</h3>
+<span class="text-xl font-bold text-primary">Rp 450k</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6">Daging sapi Wagyu kualitas premium dipanggang sempurna dengan saus red wine reduction.</p>
+<button class="w-full h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full font-bold flex items-center justify-center gap-2 shadow-md hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                        Tambah ke Pesanan
+                    </button>
+</div>
+</div>
+<!-- Item 3: Drink (Full Width Highlight) -->
+<div class="md:col-span-2 bg-surface-container-low rounded-3xl overflow-hidden flex flex-col md:flex-row group border border-outline-variant/10">
+<div class="relative h-64 md:h-auto md:w-1/2 overflow-hidden">
+<img alt="Craft Cocktail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant golden sunset cocktail in a crystal glass with a slice of orange garnish and gentle condensation on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaQVmHMwZzZ4HRkqHVLR9xWisMl0SKQVOdx9ciI6_ckD60PY5yG1p3JuOcUo1gkFdm5UvXxllNXhUPkgA1Z1kTSsjvv6xu-3YwzQKxti7BYkxE8gqWMELJ8QuxQPYe7kEU3c7EU0Yn8w2LkYhvI4V630pbe2Ry-FQ2YWbaH1RWG0Ak6MFuArqtO-v4o1T2q0-_jNHGwx_Zppo45JmSV9ChUtsqCOxV39o0VyObmjc48fpcZLzW_Nc78gtG5gxaQg5p5JItTpEfjzQ"/>
+<span class="absolute top-4 left-4 bg-white/90 backdrop-blur text-primary px-4 py-1 rounded-full font-bold text-sm">Chef's Choice</span>
+</div>
+<div class="p-8 md:w-1/2 flex flex-col justify-center">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-3xl text-on-surface">Gold Sparkle Tea</h3>
+<span class="text-2xl font-bold text-primary">Rp 65k</span>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8 italic">"Penyegar mulut yang sempurna dengan campuran teh Earl Grey, madu hutan, dan edible gold leaf."</p>
+<button class="w-full h-16 bg-gradient-to-br from-primary to-primary-container text-white rounded-full font-bold text-lg flex items-center justify-center gap-3 shadow-lg hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                        Tambah ke Pesanan
+                    </button>
+</div>
+</div>
+<!-- Item 4: Appetizer -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden flex flex-col group border border-outline-variant/10">
+<div class="relative h-64 overflow-hidden">
+<img alt="Gourmet Dish" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal platter of grilled vegetables and smoked sea salt on a rustic slate board with natural window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFzlZaYqfR2nmXkX3dRoGHNTdoq63HNIQjLfOfFeSa1S0onQghSf_2C6S5beAx6-upJ0eSfdkg771NefySrE2vIcXPicP5EYBXx6MkNxuWoNe4iK0FidT8o5yQVZbyGMhw3koQJlOVwNjlxTUgLcM8lB26xGXrnNNmKkP5eh0yEE_6N3wQKQX-PKIcLEVljrJSoIxOceyEpg2oaFVPdIsxrcZlgjn6PNlTQfcfMfKK4MqAo7YXyNFF6Xe1WnfRE9v_TgGu8OR0YkE"/>
+<span class="absolute top-4 left-4 bg-white/90 backdrop-blur text-primary px-4 py-1 rounded-full font-bold text-sm">Appetizer</span>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-on-surface">Smoked Salmon</h3>
+<span class="text-xl font-bold text-primary">Rp 120k</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6">Salmon asap pilihan disajikan dengan cream cheese dan capers segar di atas roti gandum.</p>
+<button class="w-full h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full font-bold flex items-center justify-center gap-2 shadow-md hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                        Tambah ke Pesanan
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/20 dark:bg-black/20 backdrop-blur-xl shadow-[0_-4px_24px_-4px_rgba(28,28,25,0.06)] rounded-t-3xl border-t border-white/10">
+<!-- Active Item: Menu -->
+<a class="flex flex-col items-center justify-center bg-[#c5a059] text-white rounded-full px-6 py-2 scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Menu</span>
+</a>
+<!-- Inactive Item: Cart -->
+<a class="flex flex-col items-center justify-center text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 hover:bg-[#f6f3ee] dark:hover:bg-[#31302d] rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Cart</span>
+</a>
+<!-- Inactive Item: Status -->
+<a class="flex flex-col items-center justify-center text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 hover:bg-[#f6f3ee] dark:hover:bg-[#31302d] rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="Receipt_long">receipt_long</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Status</span>
+</a>
+</nav>
+<!-- Floating Table Call Action (Table-Side Floating Action from System) -->
+<div class="fixed bottom-28 right-6">
+<button class="bg-surface-container-lowest/80 backdrop-blur-xl border border-outline-variant/20 p-4 rounded-full shadow-2xl flex items-center gap-3 text-primary font-bold group">
+<span class="material-symbols-outlined bg-primary text-white p-2 rounded-full" data-icon="notifications_active">notifications_active</span>
+<span class="pr-2 hidden sm:inline">Panggil Pelayan</span>
+</button>
+</div>
+</body></html>

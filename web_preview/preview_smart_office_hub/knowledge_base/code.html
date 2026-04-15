@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Knowledge Base - Architectural Intranet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "on-tertiary-fixed-variant": "#5c5672",
+                    "tertiary": "#615b77",
+                    "surface-dim": "#ccdde4",
+                    "inverse-primary": "#8ebbfe",
+                    "error-dim": "#4e0309",
+                    "error": "#9f403d",
+                    "secondary-fixed": "#cbe7f5",
+                    "surface-container-low": "#eff4f7",
+                    "tertiary-dim": "#554f6b",
+                    "on-error": "#fff7f6",
+                    "inverse-surface": "#0b0f10",
+                    "primary-container": "#d5e3ff",
+                    "surface-container-highest": "#d7e5eb",
+                    "outline-variant": "#a7b4ba",
+                    "surface-variant": "#d7e5eb",
+                    "on-tertiary-container": "#524c68",
+                    "tertiary-container": "#e3dbfd",
+                    "on-surface-variant": "#546166",
+                    "background": "#f7fafc",
+                    "surface-bright": "#f7fafc",
+                    "tertiary-fixed": "#e3dbfd",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#cbe7f5",
+                    "error-container": "#fe8983",
+                    "on-error-container": "#752121",
+                    "on-surface": "#283439",
+                    "outline": "#707d82",
+                    "on-secondary-fixed": "#29434e",
+                    "on-tertiary": "#fcf7ff",
+                    "on-secondary-container": "#3c5561",
+                    "surface-tint": "#2f5f9c",
+                    "surface": "#f7fafc",
+                    "secondary-dim": "#3d5762",
+                    "on-primary-container": "#1f528f",
+                    "on-secondary-fixed-variant": "#455f6b",
+                    "primary-dim": "#20538f",
+                    "secondary": "#49636f",
+                    "primary-fixed": "#d5e3ff",
+                    "on-background": "#283439",
+                    "surface-container": "#e7eff3",
+                    "primary": "#2f5f9c",
+                    "on-tertiary-fixed": "#3f3a54",
+                    "tertiary-fixed-dim": "#d5cdee",
+                    "on-secondary": "#f2faff",
+                    "secondary-fixed-dim": "#bdd9e6",
+                    "on-primary-fixed": "#004079",
+                    "on-primary-fixed-variant": "#2c5c99",
+                    "on-primary": "#f6f7ff",
+                    "primary-fixed-dim": "#bed6ff",
+                    "inverse-on-surface": "#9a9d9f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- SideNavBar (Shared Component) -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-[#eff4f7] dark:bg-slate-800 flex flex-col h-full py-8 pl-4 z-50">
+<div class="mb-12 px-6">
+<div class="text-lg font-extrabold text-[#2f5f9c] dark:text-blue-300">Editorial</div>
+<div class="text-[10px] font-manrope font-medium uppercase tracking-widest text-slate-500">Executive Portal</div>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="groups">groups</span>
+                Directory
+            </a>
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="account_tree">account_tree</span>
+                Project Tracker
+            </a>
+<!-- Active State: Knowledge Base -->
+<a class="flex items-center text-[#0052CC] dark:text-blue-400 bg-white dark:bg-slate-900 rounded-l-full py-3 pl-6 font-bold font-manrope text-sm uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="library_books">library_books</span>
+                Knowledge Base
+            </a>
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="badge">badge</span>
+                HR Portal
+            </a>
+</nav>
+<div class="mt-auto pt-8 border-t border-slate-200/50 mr-4">
+<button class="mb-6 mx-2 px-6 py-3 bg-primary text-on-primary rounded-full font-bold text-xs uppercase tracking-widest w-full flex items-center justify-center hover:bg-primary-dim transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-sm mr-2" data-icon="add">add</span>
+                New Request
+            </button>
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] transition-colors font-manrope text-xs font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="settings">settings</span>
+                Settings
+            </a>
+<a class="flex items-center text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] transition-colors font-manrope text-xs font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="logout">logout</span>
+                Sign Out
+            </a>
+</div>
+</aside>
+<!-- TopAppBar (Shared Component) -->
+<header class="fixed top-0 right-0 z-40 w-[calc(100%-16rem)] bg-[#f7fafc]/80 dark:bg-slate-900/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center flex-1 max-w-xl">
+<div class="relative w-full group">
+<span class="absolute inset-y-0 left-4 flex items-center text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</span>
+<input class="w-full bg-surface-container-low border-none rounded-full py-2.5 pl-12 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-slate-400" placeholder="Search architecture projects, files, or guidelines..." type="text"/>
+</div>
+</div>
+<div class="flex items-center space-x-6 ml-8">
+<div class="flex items-center space-x-2">
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+<button class="text-xs font-bold uppercase tracking-widest text-[#0052CC] hover:bg-slate-200/50 px-4 py-2 rounded-full transition-colors">Support</button>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-white shadow-sm">
+<img alt="Executive User Profile" class="w-full h-full object-cover" data-alt="professional portrait of a senior architect with salt and pepper hair in a minimalist office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2YtrmSBfRe2ncrA3kgJp2g6XtUBZFkHcRzDlJjCQwngshbY6WCsYh-CJkmaMJqxcYCwrkCuy4kHYg4XIYXkg_K3MNQghgrGTL3SfsHG5Wbubv6QJ9oBwBGmi8czA6weSDLY4YLv9iK2D9vOYrQrHTTu8JU0UOQlTX_gehjjH8oMxkOkQckPZWSTgA6sh2PEbvyl2cdiA6kz3_X79HRYVBrA85P1bZtd2iOfD95DkpBQGa0OwRdSNbOgGTp4AEn7ewp_eAledsI8o"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 px-12 pb-12">
+<!-- Hero Editorial Header -->
+<section class="mb-12">
+<h1 class="text-5xl font-extrabold text-on-surface tracking-tighter mb-4 leading-tight">Knowledge <br/>Repository.</h1>
+<p class="text-secondary max-w-xl text-lg font-light leading-relaxed">
+                Centralized architectural standards, procedural guidelines, and approved documentation for corporate excellence.
+            </p>
+</section>
+<div class="flex gap-8">
+<!-- 70% Left Side: Folder Structure & Main Grid -->
+<div class="w-[70%] space-y-12">
+<!-- Category Bento Grid -->
+<div class="grid grid-cols-3 gap-6">
+<!-- Category Card 1 -->
+<div class="col-span-1 bg-surface-container-lowest p-8 rounded-full shadow-sm hover:translate-y-[-4px] transition-transform group cursor-pointer">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="assignment" style="font-variation-settings: 'FILL' 1;">assignment</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">SOP</h3>
+<p class="text-sm text-secondary leading-relaxed">Standard Operating Procedures for all design phases.</p>
+<div class="mt-6 flex items-center text-xs font-bold text-primary uppercase tracking-widest">
+                            124 Files <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Category Card 2 -->
+<div class="col-span-1 bg-surface-container-low p-8 rounded-full hover:bg-surface-container-high transition-colors group cursor-pointer">
+<div class="w-12 h-12 bg-tertiary-container rounded-xl flex items-center justify-center text-tertiary mb-6">
+<span class="material-symbols-outlined" data-icon="architecture" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Templates</h3>
+<p class="text-sm text-secondary leading-relaxed">Master CAD, BIM, and presentation frameworks.</p>
+<div class="mt-6 flex items-center text-xs font-bold text-tertiary uppercase tracking-widest">
+                            86 Files <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Category Card 3 -->
+<div class="col-span-1 bg-surface-container-lowest p-8 rounded-full shadow-sm hover:translate-y-[-4px] transition-transform group cursor-pointer">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined" data-icon="gavel" style="font-variation-settings: 'FILL' 1;">gavel</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Kebijakan</h3>
+<p class="text-sm text-secondary leading-relaxed">Corporate governance and ethics documentation.</p>
+<div class="mt-6 flex items-center text-xs font-bold text-secondary uppercase tracking-widest">
+                            42 Files <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- File List Section -->
+<div>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-bold tracking-tight">Active Documents</h2>
+<div class="flex space-x-4">
+<button class="p-2 hover:bg-surface-container rounded-lg text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<button class="p-2 bg-primary-container text-on-primary-container rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="format_list_bulleted">format_list_bulleted</span>
+</button>
+</div>
+</div>
+<!-- Table Style List (No Lines) -->
+<div class="bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="grid grid-cols-12 px-8 py-4 bg-surface-container-high/50 text-[10px] font-bold uppercase tracking-[0.15em] text-on-surface-variant">
+<div class="col-span-6">Document Name</div>
+<div class="col-span-2">Department</div>
+<div class="col-span-2">Last Modified</div>
+<div class="col-span-2 text-right">Size</div>
+</div>
+<!-- File Row 1 -->
+<div class="grid grid-cols-12 px-8 py-5 items-center hover:bg-surface-container-low transition-colors cursor-pointer border-b border-transparent">
+<div class="col-span-6 flex items-center">
+<div class="w-10 h-10 rounded-xl bg-[#ffedea] flex items-center justify-center text-[#ff4d4d] mr-4">
+<span class="material-symbols-outlined" data-icon="picture_as_pdf">picture_as_pdf</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-on-surface">SOP_Project_Design_Phases_V4.pdf</div>
+<div class="text-[10px] text-secondary font-medium uppercase tracking-wider">Operational Guidelines</div>
+</div>
+</div>
+<div class="col-span-2 text-xs text-secondary">Architecture</div>
+<div class="col-span-2 text-xs text-secondary">Oct 24, 2023</div>
+<div class="col-span-2 text-right text-xs font-medium">4.2 MB</div>
+</div>
+<!-- File Row 2 -->
+<div class="grid grid-cols-12 px-8 py-5 items-center hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="col-span-6 flex items-center">
+<div class="w-10 h-10 rounded-xl bg-[#e3f2fd] flex items-center justify-center text-[#2196f3] mr-4">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-on-surface">Template_BIM_Execution_Plan_2024.docx</div>
+<div class="text-[10px] text-secondary font-medium uppercase tracking-wider">Project Templates</div>
+</div>
+</div>
+<div class="col-span-2 text-xs text-secondary">Technology</div>
+<div class="col-span-2 text-xs text-secondary">Oct 21, 2023</div>
+<div class="col-span-2 text-right text-xs font-medium">1.8 MB</div>
+</div>
+<!-- File Row 3 -->
+<div class="grid grid-cols-12 px-8 py-5 items-center hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="col-span-6 flex items-center">
+<div class="w-10 h-10 rounded-xl bg-[#e8f5e9] flex items-center justify-center text-[#4caf50] mr-4">
+<span class="material-symbols-outlined" data-icon="table_chart">table_chart</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-on-surface">Standard_Vendor_Comparison_Matrix.xlsx</div>
+<div class="text-[10px] text-secondary font-medium uppercase tracking-wider">Finance &amp; Procurement</div>
+</div>
+</div>
+<div class="col-span-2 text-xs text-secondary">Executive</div>
+<div class="col-span-2 text-xs text-secondary">Oct 19, 2023</div>
+<div class="col-span-2 text-right text-xs font-medium">850 KB</div>
+</div>
+<!-- File Row 4 -->
+<div class="grid grid-cols-12 px-8 py-5 items-center hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="col-span-6 flex items-center">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-primary mr-4">
+<span class="material-symbols-outlined" data-icon="folder_zip">folder_zip</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-on-surface">Corporate_Brand_Assets_Q4.zip</div>
+<div class="text-[10px] text-secondary font-medium uppercase tracking-wider">Branding</div>
+</div>
+</div>
+<div class="col-span-2 text-xs text-secondary">Marketing</div>
+<div class="col-span-2 text-xs text-secondary">Oct 15, 2023</div>
+<div class="col-span-2 text-right text-xs font-medium">128 MB</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 30% Right Side: Sidebar Widgets -->
+<div class="w-[30%] space-y-8">
+<!-- Quick Search / Filter Glassmorphism Card -->
+<div class="bg-white/40 backdrop-blur-xl border border-white/50 p-8 rounded-full shadow-sm">
+<h3 class="font-headline font-bold text-lg mb-6">Refine Search</h3>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Document Type</label>
+<select class="w-full bg-surface-container border-none rounded-lg text-sm p-3 focus:ring-1 focus:ring-primary">
+<option>All Formats</option>
+<option>PDF Documents</option>
+<option>Spreadsheets</option>
+<option>Presentation</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Time Period</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 bg-surface-container-lowest text-xs font-medium rounded-lg hover:bg-primary hover:text-white transition-colors">Last 7 Days</button>
+<button class="py-2 bg-primary text-white text-xs font-medium rounded-lg shadow-md shadow-primary/20">Last 30 Days</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Activity Feed -->
+<div class="bg-surface-container-low p-8 rounded-full">
+<h3 class="font-headline font-bold text-lg mb-6 flex items-center">
+<span class="material-symbols-outlined mr-2 text-primary" data-icon="history">history</span>
+                        Recent Activity
+                    </h3>
+<div class="space-y-6">
+<!-- Activity Item 1 -->
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-8 h-8 rounded-full overflow-hidden">
+<img alt="Activity user" class="w-full h-full object-cover" data-alt="portrait of a professional woman with glasses in a light filled office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlFS4amTZv-U1hSvrDSthL2kbP0RkRxCy8B6X2PG0yM_H0tF3rbZ49yOlPWteGUe-2Outetk3KDdVdzbTlci60FCI_0pZs5Tv-qzNHW53QBcNIswKGNpDT92u97mOQuZbmS8Te7--mN_KGqPBUQpKUIOEoCnmUx66DdHu4IE-hWxMOO70WhZpbVtykvHbCYddk6B-ZrPd0f1IYjQZ7xe852pjQTF3G5PgiFMCFnjc28n3Et2FzmBG5oaVN-NAxI-BHRxWEc5S5Xa4"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-primary rounded-full flex items-center justify-center text-[8px] text-white ring-2 ring-surface-container-low">
+<span class="material-symbols-outlined text-[10px]" data-icon="upload">upload</span>
+</div>
+</div>
+<div>
+<p class="text-xs text-on-surface leading-tight"><span class="font-bold">Sarah Chen</span> uploaded 4 new SOP files to <span class="font-bold text-primary">Operational Architecture</span></p>
+<span class="text-[10px] text-secondary mt-1 block">2 hours ago</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-8 h-8 rounded-full overflow-hidden">
+<img alt="Activity user" class="w-full h-full object-cover" data-alt="casual portrait of a creative designer with a beard in a modern workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-tdnbHEixPpxxzx7J1hOnvFhWULW2ucNPTzCFB67EhJNftYg6OgDlyVPp8hxf1GMLEVHj5Rrk2pxf8bSUlhJa6rk7eh1rSMI2K33BqA-eHI_R1L9w1D2O1j4_uRfJewjSngtVSSW50W-AvLbgrUgj6ZqdWqOJ-CyhPy9WT5lpFEd0eI6xSwmGs5lxEigiAPPQnmlWsHrYEvoRW0oLLtovVQi8CYkJevA2yFTfUyHf4ievxn7Op3-ZbLhQ9wHhq0bGqxRMOLoxw84"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-tertiary rounded-full flex items-center justify-center text-[8px] text-white ring-2 ring-surface-container-low">
+<span class="material-symbols-outlined text-[10px]" data-icon="edit">edit</span>
+</div>
+</div>
+<div>
+<p class="text-xs text-on-surface leading-tight"><span class="font-bold">Marco Rossi</span> updated <span class="font-bold text-tertiary">Site_Survey_Template_V2</span></p>
+<span class="text-[10px] text-secondary mt-1 block">5 hours ago</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-white rounded-full transition-colors">
+                        View Full Audit Log
+                    </button>
+</div>
+<!-- Featured Publication (Editorial Card) -->
+<div class="relative overflow-hidden rounded-full h-64 group">
+<img alt="Editorial Background" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="architectural low angle shot of a modern glass skyscraper reflecting the blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUcmcBr5jFo1O8KEer12M66U0pa1Vc6fLvBR_sg5S4wLaQfLD06wBxw0Fe8qt8xFidJskNB3tPTnM3kz7YKE79seyWtJDbd7KVab_wdZRJQOXtOH3ezUQAZB_s8Dd7SRxNgG1X_eWN4Ko0gFDYbHibHozguNXf_09-W3soySrY1kHzJay49cXnLHqH8KiHdXayX-eB4nC1famUcQfYUVPlAfyKVsvqszwYGeQMBbyOLvCLuyp2MBhfC0geRogo07GRR9Tnnu60FPc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<div class="text-[10px] font-bold uppercase tracking-[0.2em] mb-2 opacity-80">Announcements</div>
+<h4 class="font-headline font-bold text-xl leading-tight mb-4">New Sustainability Guidelines for 2024 Released.</h4>
+<button class="px-4 py-2 bg-white text-primary text-[10px] font-bold uppercase tracking-widest rounded-lg flex items-center group-hover:bg-primary-container transition-colors">
+                            Read Now <span class="material-symbols-outlined ml-2 text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#d7eba4",
+                    "primary-fixed": "#ffdbcc",
+                    "on-secondary-fixed-variant": "#3d4c17",
+                    "on-primary-fixed-variant": "#7b2f00",
+                    "on-primary-fixed": "#351000",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-surface": "#1c1c18",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#74554b",
+                    "surface-bright": "#fdf9f3",
+                    "inverse-primary": "#ffb695",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#31302d",
+                    "on-secondary-container": "#5a6a32",
+                    "on-tertiary-fixed-variant": "#5d4037",
+                    "surface-tint": "#a23f00",
+                    "inverse-on-surface": "#f4f0ea",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdbd0",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "primary": "#9e3e00",
+                    "outline-variant": "#e0c0b2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#e7bdb1",
+                    "primary-container": "#c2520f",
+                    "on-surface-variant": "#594238",
+                    "outline": "#8c7166",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#bbce8b",
+                    "on-tertiary-fixed": "#2c160e",
+                    "on-background": "#1c1c18",
+                    "surface": "#fdf9f3",
+                    "background": "#fdf9f3",
+                    "on-tertiary-container": "#fffbff",
+                    "secondary-container": "#d7eba4",
+                    "primary-fixed-dim": "#ffb695",
+                    "surface-container": "#f1ede7",
+                    "tertiary-container": "#8f6d62",
+                    "on-primary-container": "#fffbff",
+                    "surface-variant": "#e6e2dc",
+                    "secondary": "#54642c",
+                    "surface-dim": "#dddad4",
+                    "on-secondary-fixed": "#151f00",
+                    "surface-container-high": "#ebe8e2",
+                    "surface-container-highest": "#e6e2dc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+        }
+        .tonal-transition {
+            transition: background-color 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fdf9f3]/80 backdrop-blur-xl dark:bg-stone-950/80 shadow-sm dark:shadow-none tonal-transition">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<span class="text-2xl font-bold tracking-widest text-[#9e3e00] dark:text-[#c2520f] font-['Plus_Jakarta_Sans']">RM PUSPA</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="#">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="#">About Us</a>
+<a class="text-[#9e3e00] dark:text-[#c2520f] font-bold border-b-2 border-[#9e3e00] transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="#">Locations</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300 font-['Plus_Jakarta_Sans']" href="#">Gallery</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-semibold shadow-lg hover:scale-95 duration-200 transition-transform">
+                Reserve Table
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Hero Editorial Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-24">
+<div class="lg:col-span-7">
+<span class="text-primary font-bold tracking-[0.2em] text-sm uppercase mb-4 block">Visit Us</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                    The Heart of <br/>
+<span class="text-primary-container">Bekasi's Spice.</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-xl font-light leading-relaxed">
+                    Experience authentic Indonesian warmth at our flagship hearth. Whether you seek the intimacy of a sit-down feast or the comfort of home delivery, we are here to serve.
+                </p>
+</div>
+<div class="lg:col-span-5 hidden lg:block">
+<div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Interior of a modern Indonesian restaurant with warm wooden textures, hanging pendant lights, and vibrant green plants at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClqqNwmiZapkUB9mKk61Fv6Eg9XaGp6y8yn1GJaqv4teS65W2YyzltgAh36rX9TSkV9vl1zMDyEDKBbCW0eCOdSQEbkjSbjOhJgtrJlZT0Y65m9NQypMiNn0NqQCBZejSIjmm65Oe1R84g8JsjzN1UkUSRvyocGpN4ol3RDeBkQGRoVRYWQag2P-edkcUOeE-gNEAr9WnZEpPqbCEAED78AbyFef93ioaYxoAZnk2pvlT-S57IF0zOWJ5zODnCp1abU-zs8Taj81c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Info Grid (Asymmetric Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Address Card -->
+<div class="md:col-span-2 bg-surface-container-low rounded-[32px] p-10 flex flex-col justify-between min-h-[320px]">
+<div>
+<div class="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-4">Find Your Way</h3>
+<p class="text-xl text-on-surface-variant leading-relaxed max-w-md">
+                        Jln. Raya Metland Cibitung, Ruko Melawai 2, Blok C3A, No. 35, Wanasari, Kec. Cibitung, Kabupaten Bekasi
+                    </p>
+</div>
+<div class="flex gap-4 mt-8">
+<a class="flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+                        Get Directions
+                        <span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- Hours & Status Card -->
+<div class="bg-secondary-container rounded-[32px] p-10 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="w-12 h-12 bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<span class="bg-white/80 backdrop-blur px-4 py-1.5 rounded-full text-secondary font-bold text-xs uppercase tracking-wider">Open Now</span>
+</div>
+<div>
+<h3 class="text-2xl font-headline font-bold mb-2 text-on-secondary-container">Hours of Warmth</h3>
+<p class="text-on-secondary-container opacity-80 mb-6">Serving daily from 10 AM</p>
+<div class="text-4xl font-headline font-extrabold text-on-secondary-container">
+                        Open until <br/> 9 PM
+                    </div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Contact Card -->
+<div class="bg-surface-container-highest rounded-[32px] p-8 flex flex-col justify-center items-center text-center group transition-colors hover:bg-primary-container hover:text-on-primary-container">
+<span class="material-symbols-outlined text-4xl mb-4 group-hover:text-on-primary-container transition-colors">call</span>
+<span class="text-sm uppercase tracking-widest font-bold opacity-60 mb-2">Phone</span>
+<span class="text-xl font-headline font-bold">0878-8844-2277</span>
+</div>
+<!-- Service Option 1 -->
+<div class="bg-surface-container-low rounded-[32px] p-8 flex flex-col items-center justify-center text-center hover:scale-[1.02] transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">restaurant</span>
+<span class="font-headline font-bold text-lg">Dine-in</span>
+<span class="text-sm opacity-60 mt-1">Full Service Experience</span>
+</div>
+<!-- Service Option 2 -->
+<div class="bg-surface-container-low rounded-[32px] p-8 flex flex-col items-center justify-center text-center hover:scale-[1.02] transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">takeout_dining</span>
+<span class="font-headline font-bold text-lg">Takeaway</span>
+<span class="text-sm opacity-60 mt-1">Quick Pickup</span>
+</div>
+<!-- Service Option 3 -->
+<div class="bg-surface-container-low rounded-[32px] p-8 flex flex-col items-center justify-center text-center hover:scale-[1.02] transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">delivery_dining</span>
+<span class="font-headline font-bold text-lg">Delivery</span>
+<span class="text-sm opacity-60 mt-1">Doorstep Service</span>
+</div>
+</div>
+<!-- Map Section -->
+<div class="mt-12 w-full h-[500px] rounded-[40px] overflow-hidden bg-surface-container-high relative">
+<div class="absolute inset-0 bg-stone-200" data-location="Bekasi, Indonesia" style="">
+<img class="w-full h-full object-cover opacity-50 grayscale mix-blend-multiply" data-alt="Modern stylized map illustration showing Bekasi urban area with clean minimalist design and warm color accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1jeWHYll25EWmQRGCL3LUcuN1WI8HyrioBrugytRHMm_TxMR11Ei6WL5tsCfwZnIjo5YZuVtVEYViEQZgltqM1gcqOmGEp-R_-6cHXjzJo6bMgHlcYkDR6riMwAJiroRQPgtkpVzpTQaTqc7ILN3O7Bk5WAvbkt5yG7dac73eUtRq-uUQkOVf7HljIK1z7vVG46PMtKkbHL_KFmGWxlMp64fHWY7-BaqMVkoqHF2xkv38mWWKwMOWSN1oOfkxkOHyoznP0b2MWRE"/>
+</div>
+<!-- Interactive Map Overlay UI -->
+<div class="absolute top-8 left-8 p-6 bg-white/90 backdrop-blur-xl rounded-3xl shadow-xl max-w-sm hidden md:block">
+<h4 class="font-headline font-bold text-lg mb-2">RM Puspa Metland</h4>
+<p class="text-sm text-on-surface-variant mb-4">Visit us at the Ruko Melawai complex for easy parking and comfortable dining.</p>
+<div class="flex gap-2">
+<button class="bg-primary text-on-primary px-4 py-2 rounded-full text-sm font-bold">Open Maps</button>
+<button class="border border-outline-variant px-4 py-2 rounded-full text-sm font-bold">Copy Address</button>
+</div>
+</div>
+<!-- Map Pin Placeholder -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="w-16 h-16 bg-primary/20 rounded-full absolute -top-4 -left-4 animate-ping"></div>
+<div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white border-4 border-white shadow-lg relative z-10">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-900 w-full rounded-t-[32px] mt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-12 py-16 max-w-7xl mx-auto">
+<div class="flex flex-col gap-4">
+<span class="text-xl font-bold text-[#9e3e00] font-headline tracking-widest">RM PUSPA</span>
+<p class="font-['Be_Vietnam_Pro'] text-sm text-stone-500 leading-relaxed">
+                    The Modern Hearth of Indonesian Cuisine. Bringing the soul of the archipelago to your table.
+                </p>
+<p class="font-['Be_Vietnam_Pro'] text-xs text-stone-400 mt-4">
+                    © 2024 RM Puspa. All rights reserved.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-sm uppercase tracking-widest text-[#9e3e00]">Contact</h4>
+<div class="flex flex-col gap-2 font-['Be_Vietnam_Pro'] text-sm">
+<span class="text-stone-500">Jl. Teuku Umar No.12, Cibitung, Bekasi</span>
+<span class="text-stone-500">+62 21 8832 1234</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-sm uppercase tracking-widest text-[#9e3e00]">Follow Us</h4>
+<div class="flex flex-col gap-2 font-['Be_Vietnam_Pro'] text-sm">
+<a class="text-stone-500 hover:underline decoration-[#9e3e00]" href="#">Instagram</a>
+<a class="text-stone-500 hover:underline decoration-[#9e3e00]" href="#">WhatsApp</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

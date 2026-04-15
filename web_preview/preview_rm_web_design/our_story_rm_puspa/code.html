@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam_Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#d7eba4",
+                    "primary-fixed": "#ffdbcc",
+                    "on-secondary-fixed-variant": "#3d4c17",
+                    "on-primary-fixed-variant": "#7b2f00",
+                    "on-primary-fixed": "#351000",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-surface": "#1c1c18",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#74554b",
+                    "surface-bright": "#fdf9f3",
+                    "inverse-primary": "#ffb695",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#31302d",
+                    "on-secondary-container": "#5a6a32",
+                    "on-tertiary-fixed-variant": "#5d4037",
+                    "surface-tint": "#a23f00",
+                    "inverse-on-surface": "#f4f0ea",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdbd0",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "primary": "#9e3e00",
+                    "outline-variant": "#e0c0b2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#e7bdb1",
+                    "primary-container": "#c2520f",
+                    "on-surface-variant": "#594238",
+                    "outline": "#8c7166",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#bbce8b",
+                    "on-tertiary-fixed": "#2c160e",
+                    "on-background": "#1c1c18",
+                    "surface": "#fdf9f3",
+                    "background": "#fdf9f3",
+                    "on-tertiary-container": "#fffbff",
+                    "secondary-container": "#d7eba4",
+                    "primary-fixed-dim": "#ffb695",
+                    "surface-container": "#f1ede7",
+                    "tertiary-container": "#8f6d62",
+                    "on-primary-container": "#fffbff",
+                    "surface-variant": "#e6e2dc",
+                    "secondary": "#54642c",
+                    "surface-dim": "#dddad4",
+                    "on-secondary-fixed": "#151f00",
+                    "surface-container-high": "#ebe8e2",
+                    "surface-container-highest": "#e6e2dc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, rgba(253, 249, 243, 0.8), rgba(253, 249, 243, 0));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fdf9f3]/80 backdrop-blur-xl dark:bg-stone-950/80 shadow-sm dark:shadow-none font-['Plus_Jakarta_Sans'] tracking-tight">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-widest text-[#9e3e00] dark:text-[#c2520f]">RM PUSPA</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300" href="#">Menu</a>
+<a class="text-[#9e3e00] dark:text-[#c2520f] font-bold border-b-2 border-[#9e3e00]" href="#">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300" href="#">Locations</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#9e3e00] transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2 rounded-full font-semibold transition-all scale-95 duration-200">
+                Reserve Table
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 py-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-6">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-sm">Est. 1984</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-tight">
+                    The Modern Hearth <br/>
+<span class="text-primary-container">of Indonesian Soul</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-2xl leading-relaxed">
+                    At RM Puspa, we believe the heart of every neighborhood is the table where stories are shared over steaming plates of authentic spice and heritage.
+                </p>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Close-up of traditional Indonesian spices including star anise, cinnamon, and cloves scattered on a dark wooden rustic table with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO4gB21mJfjXp2I7Jfk5Kyj9xJGAWSmHm2Pjd_mvzG9XKIdMEpKBfbWvqhZRNEcy8g6wo3prLbboviw9alYYxx5BQG1Wf6yLddyhy8uCw-xw0eeYoImPwxvlw8hOA_R4yXjsNa0Eosiq_sYKYxWac_qoxKwx2BDdnAAqzn-U6Fuj9MgfGNX7yR3qD-L-yDPKQ5wgf99EkMQN8tuqVvhZqpBpLl2JodiEVs1nOXqUssVhkYke5VWJe-TSzYekB9Ug54zMnGwzoDTsg"/>
+</div>
+<div class="absolute -bottom-6 -left-6 w-48 h-48 bg-secondary-container rounded-2xl p-6 flex flex-col justify-end hidden md:flex">
+<span class="text-on-secondary-container font-headline text-4xl font-bold">40</span>
+<span class="text-on-secondary-container text-sm font-medium">Years of culinary excellence</span>
+</div>
+</div>
+</section>
+<!-- Our Story / Narrative Section -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline text-4xl font-bold text-on-surface">Our Heritage</h2>
+<div class="w-16 h-1 bg-primary"></div>
+</div>
+<div class="prose prose-stone prose-lg text-on-surface-variant leading-relaxed space-y-6 font-body">
+<p>
+                            What began as a small roadside stall in the heart of Bekasi has grown into a cherished destination for those seeking the true taste of Indonesia. Founded by Ibu Puspa, our kitchen remains a temple to the diverse flavors of the archipelago.
+                        </p>
+<p>
+                            We don't just cook food; we preserve memories. Every sambal is hand-ground, every rendang is slow-simmered for hours, and every leaf of pandan is sourced from local farmers who share our commitment to quality.
+                        </p>
+<p>
+                            Today, RM Puspa stands as a bridge between generations—a modern hearth where traditional techniques meet contemporary hospitality. We invite you to sit, linger, and discover why we are the soul of the neighborhood.
+                        </p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-12">
+<div class="space-y-4">
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Candid shot of a chef's hands carefully garnishing a vibrant Indonesian dish with fresh herbs in a professional kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzgUOFns85cPRZmm7x8hQ6-hjP4sevK0b6sGPzM7RGrhOL7cD4g7t-Lh5kyVnbvW6zKSWSkRSN1Wvl91izdgIFBkxBCvvKyXQ9GEsMTg_m6utwGa0g3yzXsdIS44QWWZCWhyuSWlWBdjK02JCoYBH5cj7ngKaUrn8Qday5XLVsFW7XzAgTs1NaVVlLteaPQLJZm6iPcXFK8P5I6Ea0yqau5AIAt6CDQYBsg7M_u0Sm7_7OPJULLy2NjkZ413i3r3LgEO7M2pzRbrM"/>
+</div>
+<div class="aspect-[3/4] rounded-2xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Interior of a modern Indonesian restaurant with warm wood accents, woven textures, and soft ambient pendant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYsqL06nuR6A4D5s8CR9PswFUGg9rUljcuXskOufZM7vEDRaaDWGgdco3CWefAH0YDu4GP2I7b1Rh-ynKD_MfRwKiS3hSkUkPxuaBN5rcetp5MGBJwhdhhWoFZOW9AdWcqBLt5CATQUu9wJAF3DQRyTlKeMD9iXhTG42Ba7xf5GQDCRnhiJI92s-XQq3K-KrXcs7iqT7P7IIWwaTOwTF9vqIpgdR4S4BKcBk7XdY8DRd9WSuY_Z-JgiVMw6OkqZxQ2BR11wiiLL6g"/>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling professional chef in a clean white uniform standing in a kitchen with industrial steel background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc2BAIQh7B-mGR4PIsIcOKR7bv9U2xBw-f780oCV5DCTtnc4Kad_rli-n60m6FemAfUpbnVBgjSscZfAoLXS6PIe05EFyoa-zaPP8Gue2lO3QMw5MWNlGxdefNT74r4nMQa1mhXjtAj0fXN1KwAJ0i-M67yO7FuDRPn57Pt_9oKaCYLAGiWGZtI2w3bSLGuznnbFJMYXUTQAsNJyw3YGwt_CCtlo2Q74L_oorni-YDnl_Yi3BLSjV9p5iuS-zKFEKEWGEAd7q9au4"/>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A large traditional Indonesian feast spread across a wooden table with banana leaves and colorful ceramic bowls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5LgOCvbIDQsMrutOLYoEIcwJ1JINDeH51i-fNUNqOT8JRMhrZANH6ngzN-9Qr0Ef8FzdXBdaOcB3TsK2YoiHMidPlYD3Ps9_tLhf-qBMnUpwZBw3QGwvyqKMohfkcoA1pIdkIlx63kCGBv-NV_PwS6v4umATE3QLs5NGrNru1qz7NZpmLSGvK7TcKZIMjOBAWdczPAd43U6MZVRAQvxrfey-UlKOEzCsjd5hQHF0hWlVRsKu1YJFmIL9Ois1zopqLR_pDkXAnymI"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Section - Bento Style -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+<h2 class="font-headline text-center text-4xl font-bold mb-16">The Pillars of Our Hearth</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-3xl p-8 flex flex-col justify-between hover:bg-surface-container-high transition-colors group">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<h3 class="text-2xl font-bold font-headline">Authentic Spices</h3>
+<p class="text-on-surface-variant">We source our spices directly from traditional markets, ensuring the aromatic profile of our dishes remains unchanged since 1984.</p>
+</div>
+<div class="mt-8 border-t border-outline-variant/30 pt-6">
+<span class="text-sm font-bold text-primary group-hover:underline">Explore Sourcing</span>
+</div>
+</div>
+<!-- Card 2 (Large Column) -->
+<div class="bg-primary text-on-primary rounded-3xl p-8 md:col-span-1 flex flex-col justify-center text-center relative overflow-hidden">
+<div class="relative z-10 space-y-4">
+<h3 class="text-3xl font-bold font-headline">The Community</h3>
+<p class="text-primary-fixed/80">More than a restaurant, we are a gathering place for neighbors to celebrate life's milestones.</p>
+<div class="pt-4">
+<button class="bg-on-primary text-primary px-8 py-3 rounded-full font-bold">Join the Table</button>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container rounded-bl-full -mr-8 -mt-8 opacity-50"></div>
+</div>
+<!-- Card 3 -->
+<div class="bg-secondary-container rounded-3xl p-8 flex flex-col justify-between hover:bg-secondary-fixed transition-colors">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 1;">eco</span>
+<h3 class="text-2xl font-bold font-headline text-on-secondary-container">Local Focus</h3>
+<p class="text-on-secondary-container/80">Sustainability isn't a buzzword for us; it's our practice. 90% of our ingredients are sourced within a 50km radius.</p>
+</div>
+<div class="mt-8">
+<span class="text-sm font-bold text-secondary">Our Producers</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="bg-surface-container-lowest py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl space-y-4">
+<h2 class="font-headline text-4xl font-bold text-on-surface">The Masters of Spice</h2>
+<p class="text-on-surface-variant">Meet the dedicated team that brings the RM Puspa experience to life every single day.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 pb-8 overflow-x-auto snap-x no-scrollbar">
+<!-- Team Card 1 -->
+<div class="min-w-[300px] snap-start group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Portrait of a head chef with crossed arms and a confident smile in a modern restaurant kitchen setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd5S3LIZ3ATE5MLqto3qf3UrlRTr8UwOCkA57k6I9EFE2QU3UbfWcnj7EsqmL1cVjHdIt946ZeiMsnD9FN4crIy2727OJhpyM_cdpOPdWoT032_ktblht4kM1J-_-TvJGLYI54RR8IHpoHCpUZ_NxxhpNNF1JFYF7XtnZBMIlER9m7znKRJeaZC_C1D453a6niKjSIpkRipVrHaW-74fsdwOb7RxFCZBY_dLfad71286RFL5eMGFBSCfb4TI1wcjxR6qgImKOn0p8"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Chef Surya Wijaya</h4>
+<p class="text-primary font-medium">Head of Culinary Heritage</p>
+</div>
+<!-- Team Card 2 -->
+<div class="min-w-[300px] snap-start group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Friendly female manager in professional attire standing in a brightly lit restaurant foyer with green plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt_X7q5gqmB7P64wMuWKyJpGo4P-BGhsHMJUtauWpwf6LGbXkLPS7JweVI_LsAD9_OHggRpCmIndbKlls4SW3__09pxAkS023jZXm4wRPOcb8nc1dKu4ANMWqLVn6VS9i3hxr_krBsP1a9QNsS017mi5QbkRhgQEVlF3hZrWhlvYEvqtLwUA2rpgxR_poaer5csGtnUKASB_mSOICDz9NxRL4Vx4lYlNb4Zy90PTmSreh7qwLgp0316R9YbIDeAtvqMoG12PhWm18"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Maya Santoso</h4>
+<p class="text-primary font-medium">Hospitality Director</p>
+</div>
+<!-- Team Card 3 -->
+<div class="min-w-[300px] snap-start group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Creative pastry chef focusing on plating a delicate traditional Indonesian dessert with modern presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlvu1GYFa8VyCmoBn94tjnIPnYG3iUYa9SaF9TkiuRnh-L5F56MFLZ1UCle3URWulbCliA4MHpvraxPlJ-tnNs0gwjpGxUNPYDJS4kr-8c9_j5IXTpHtQUpIA7Zv7-EB2PILE3SvUW7TIk_t6t9n48lXOAHTaGtuBWvg_oWJTfKLRUjZdr97-hnys8lEEoQRQBF9B2E8_MXwlksTdWOTkb5bw8yyXu8wM93yx739or76YXI7tf9t2EMLIOPlxyhlkAJsQJDHTHEgo"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Chef Budi Arta</h4>
+<p class="text-primary font-medium">Pastry &amp; Sweets Specialist</p>
+</div>
+<!-- Team Card 4 -->
+<div class="min-w-[300px] snap-start group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Young energetic team member smiling while holding a tray of drinks in a vibrant restaurant atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdtlTdQIM6xc--waaqdiAaUBWuPwQZoHbLKRzt9yfjMIr_lLWR6CCTMSo_qF63eR_OJHE5GkOQc9jNCONUjIx-HJewuk4KihhStuS4cqato5uOehSsyDboZXmluwmBojEPZuXELmHGq6BmqlrbGFtkDGzb-pRQqh3zqojsCL18y-jjTHNQpfDE7jNQ3Z6RIFB4-F2mzHgMIS4QAaejb6-zrN72LoZcnK-f-g9eCPsnw_hoGXwfnd7OO2wjlh1wXg00tVvKdHDP8xU"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Andi Pratama</h4>
+<p class="text-primary font-medium">Floor Lead</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[32px] mt-20 bg-stone-100 dark:bg-stone-900 tonal-shift-bg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-12 py-16 max-w-7xl mx-auto font-['Be_Vietnam_Pro'] text-sm">
+<div class="space-y-6">
+<div class="text-xl font-bold text-[#9e3e00]">RM PUSPA</div>
+<p class="text-stone-500 max-w-xs leading-relaxed">
+                    © 2024 RM Puspa. The Modern Hearth of Indonesian Cuisine.
+                </p>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold text-[#9e3e00] uppercase tracking-wider">Contact</h4>
+<ul class="space-y-3 text-stone-500">
+<li class="hover:underline decoration-[#9e3e00] cursor-pointer">Jl. Teuku Umar No.12, Cibitung, Bekasi</li>
+<li class="hover:underline decoration-[#9e3e00] cursor-pointer">+62 21 8832 1234</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold text-[#9e3e00] uppercase tracking-wider">Social</h4>
+<ul class="space-y-3 text-stone-500">
+<li class="hover:underline decoration-[#9e3e00] cursor-pointer">Instagram</li>
+<li class="hover:underline decoration-[#9e3e00] cursor-pointer">WhatsApp</li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

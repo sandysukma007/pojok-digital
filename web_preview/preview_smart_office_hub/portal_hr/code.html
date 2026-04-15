@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "on-tertiary-fixed-variant": "#5c5672",
+                    "tertiary": "#615b77",
+                    "surface-dim": "#ccdde4",
+                    "inverse-primary": "#8ebbfe",
+                    "error-dim": "#4e0309",
+                    "error": "#9f403d",
+                    "secondary-fixed": "#cbe7f5",
+                    "surface-container-low": "#eff4f7",
+                    "tertiary-dim": "#554f6b",
+                    "on-error": "#fff7f6",
+                    "inverse-surface": "#0b0f10",
+                    "primary-container": "#d5e3ff",
+                    "surface-container-highest": "#d7e5eb",
+                    "outline-variant": "#a7b4ba",
+                    "surface-variant": "#d7e5eb",
+                    "on-tertiary-container": "#524c68",
+                    "tertiary-container": "#e3dbfd",
+                    "on-surface-variant": "#546166",
+                    "background": "#f7fafc",
+                    "surface-bright": "#f7fafc",
+                    "tertiary-fixed": "#e3dbfd",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#cbe7f5",
+                    "error-container": "#fe8983",
+                    "on-error-container": "#752121",
+                    "on-surface": "#283439",
+                    "outline": "#707d82",
+                    "on-secondary-fixed": "#29434e",
+                    "on-tertiary": "#fcf7ff",
+                    "on-secondary-container": "#3c5561",
+                    "surface-tint": "#2f5f9c",
+                    "surface": "#f7fafc",
+                    "secondary-dim": "#3d5762",
+                    "on-primary-container": "#1f528f",
+                    "on-secondary-fixed-variant": "#455f6b",
+                    "primary-dim": "#20538f",
+                    "secondary": "#49636f",
+                    "primary-fixed": "#d5e3ff",
+                    "on-background": "#283439",
+                    "surface-container": "#e7eff3",
+                    "primary": "#2f5f9c",
+                    "on-tertiary-fixed": "#3f3a54",
+                    "tertiary-fixed-dim": "#d5cdee",
+                    "on-secondary": "#f2faff",
+                    "secondary-fixed-dim": "#bdd9e6",
+                    "on-primary-fixed": "#004079",
+                    "on-primary-fixed-variant": "#2c5c99",
+                    "on-primary": "#f6f7ff",
+                    "primary-fixed-dim": "#bed6ff",
+                    "inverse-on-surface": "#9a9d9f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-surface-container-low {
+            background-color: #eff4f7;
+        }
+        .tonal-shift-no-lines {
+            border: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-[#eff4f7] dark:bg-slate-800 flex flex-col h-full py-8 pl-4 z-50">
+<div class="mb-12 px-6">
+<div class="text-lg font-extrabold text-[#2f5f9c] dark:text-blue-300 tracking-tight">Editorial</div>
+<div class="font-manrope text-[10px] font-medium uppercase tracking-widest text-slate-500 mt-1">Executive Portal</div>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Directory</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">account_tree</span>
+<span>Project Tracker</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span>Knowledge Base</span>
+</a>
+<a class="flex items-center space-x-3 text-[#0052CC] dark:text-blue-400 bg-white dark:bg-slate-900 rounded-l-full py-3 pl-6 font-bold font-manrope text-sm uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">badge</span>
+<span>HR Portal</span>
+</a>
+</nav>
+<div class="mt-auto space-y-1">
+<button class="mb-6 mx-4 py-3 px-4 bg-primary text-on-primary rounded-xl flex items-center justify-center space-x-2 shadow-sm hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+<span class="font-bold text-sm">New Request</span>
+</button>
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 py-3 pl-6 hover:text-[#0052CC] hover:translate-x-1 transition-transform font-manrope text-sm font-medium uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 z-40 w-[calc(100%-16rem)] bg-[#f7fafc]/80 dark:bg-slate-900/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-6">
+<h1 class="text-xl font-black text-[#0052CC] dark:text-blue-500 tracking-tighter">Architectural Intranet</h1>
+<div class="h-8 w-[1px] bg-outline-variant/20 hidden md:block"></div>
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-2 rounded-full w-64 group focus-within:ring-2 ring-primary/20 transition-all">
+<span class="material-symbols-outlined text-outline text-lg">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-body placeholder:text-outline-variant" placeholder="Cari dokumen..." type="text"/>
+</div>
+</div>
+<div class="flex items-center space-x-6">
+<button class="p-2 rounded-full hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors relative">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">help_outline</span>
+</button>
+<div class="flex items-center space-x-3 pl-4 border-l border-outline-variant/20">
+<div class="text-right">
+<div class="text-sm font-bold text-on-surface">Alex Graham</div>
+<div class="text-[10px] uppercase tracking-tighter text-secondary">Senior Architect</div>
+</div>
+<img alt="Executive User Profile" class="w-10 h-10 rounded-full object-cover shadow-sm ring-2 ring-white" data-alt="headshot of a confident professional man in a navy blazer against a neutral architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ7rkKGTp7ePvYRzWkgzCwF6lOiQFHgtyVv8uJ_bioz8kGKoCd-BS1lmYuuNKBon0mij8o91WzbfeplXeIHP5b_nQ84dC4tsbeGDgBr7ptlTP2fB0kkMAcLTSwjn95ZGFK82WdZ29gS43Z1nQ6pCYRXR6LHRW_kGyUr04VIpC6yW-XSTS9nFB57zNLHLBYZ9oYtaXXsfN_cNa03-xkNqOGpqIb3ILI6pku6XzFKH32ahIEhXh8yiv6KAfKiRNIpUSMfrpUVuPD5gY"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 p-8 min-h-screen">
+<div class="max-w-7xl mx-auto">
+<!-- Hero Header -->
+<div class="mb-12">
+<h2 class="text-5xl font-extrabold tracking-tight text-on-surface mb-2">Portal HR Mandiri</h2>
+<p class="text-secondary font-body max-w-2xl">Kelola pengajuan cuti, pantau riwayat administrasi, dan akses dokumen kepegawaian Anda dalam satu ruang editorial yang terintegrasi.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Left: Form Submission (70%) -->
+<div class="col-span-12 lg:col-span-8 space-y-6">
+<!-- Quick Stats Row -->
+<div class="grid grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">event_available</span>
+<span class="text-xs font-bold text-primary px-2 py-1 bg-primary-container rounded-full">Tersedia</span>
+</div>
+<div class="text-3xl font-black text-on-surface">12</div>
+<div class="text-[10px] uppercase font-bold text-outline tracking-widest">Sisa Cuti Tahunan</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-secondary text-3xl">pending_actions</span>
+<span class="text-xs font-bold text-secondary px-2 py-1 bg-secondary-container rounded-full">Proses</span>
+</div>
+<div class="text-3xl font-black text-on-surface">02</div>
+<div class="text-[10px] uppercase font-bold text-outline tracking-widest">Pengajuan Pending</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-tertiary text-3xl">task_alt</span>
+<span class="text-xs font-bold text-tertiary px-2 py-1 bg-tertiary-container rounded-full">Selesai</span>
+</div>
+<div class="text-3xl font-black text-on-surface">08</div>
+<div class="text-[10px] uppercase font-bold text-outline tracking-widest">Total Cuti Diambil</div>
+</div>
+</div>
+<!-- Leave Request Form Card -->
+<div class="bg-surface-container-lowest rounded-full p-10 shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-extrabold tracking-tight flex items-center gap-3">
+<span class="w-10 h-10 bg-primary-container flex items-center justify-center rounded-xl">
+<span class="material-symbols-outlined text-primary">edit_calendar</span>
+</span>
+                                Form Pengajuan Cuti
+                            </h3>
+<span class="text-xs font-medium text-outline-variant bg-surface-container px-3 py-1 rounded-full italic">ID Pengajuan Otomatis: REQ-2024-081</span>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="block text-[10px] uppercase font-bold tracking-widest text-on-surface-variant px-1">Jenis Cuti</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b-2 border-surface-container-high focus:border-primary focus:ring-0 py-3 px-1 text-sm font-medium transition-all">
+<option>Cuti Tahunan (Personal Leave)</option>
+<option>Cuti Sakit (Medical Leave)</option>
+<option>Cuti Penting (Special Leave)</option>
+<option>Izin Khusus</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="block text-[10px] uppercase font-bold tracking-widest text-on-surface-variant px-1">Delegasi Tugas Ke</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b-2 border-surface-container-high focus:border-primary focus:ring-0 py-3 px-1 text-sm font-medium transition-all">
+<option>Pilih Rekan Kerja...</option>
+<option>Maya Putri - Project Architect</option>
+<option>Budi Santoso - Lead Engineer</option>
+<option>Dina Lorenza - Studio Manager</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="block text-[10px] uppercase font-bold tracking-widest text-on-surface-variant px-1">Tanggal Mulai</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-surface-container-high focus:border-primary focus:ring-0 py-3 px-1 text-sm font-medium transition-all" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[10px] uppercase font-bold tracking-widest text-on-surface-variant px-1">Tanggal Selesai</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-surface-container-high focus:border-primary focus:ring-0 py-3 px-1 text-sm font-medium transition-all" type="date"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-[10px] uppercase font-bold tracking-widest text-on-surface-variant px-1">Alasan Pengajuan</label>
+<textarea class="w-full bg-surface-container-lowest border-0 border-b-2 border-surface-container-high focus:border-primary focus:ring-0 py-3 px-1 text-sm font-medium transition-all resize-none" placeholder="Jelaskan secara singkat keperluan Anda..." rows="3"></textarea>
+</div>
+<div class="flex items-center justify-between pt-4">
+<div class="flex items-center gap-4">
+<button class="px-6 py-3 text-sm font-bold text-secondary hover:bg-surface-container rounded-xl transition-colors" type="button">Batalkan</button>
+<button class="px-8 py-3 bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold rounded-xl shadow-lg hover:shadow-primary/20 transition-all active:scale-95" type="submit">Ajukan Sekarang</button>
+</div>
+<p class="text-xs text-outline italic">Pengajuan akan dikirim ke Atasan Langsung &amp; HR.</p>
+</div>
+</form>
+</div>
+<!-- History Table (Modern List) -->
+<div class="bg-surface-container-lowest rounded-full p-8 shadow-sm">
+<div class="flex items-center justify-between mb-6 px-2">
+<h3 class="text-xl font-extrabold tracking-tight">Riwayat Pengajuan</h3>
+<button class="text-sm font-bold text-primary flex items-center gap-1 hover:underline">
+                                Lihat Semua <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant border-b border-surface-container">
+<th class="pb-4 px-4 font-bold">Kategori</th>
+<th class="pb-4 px-4 font-bold">Periode</th>
+<th class="pb-4 px-4 font-bold">Durasi</th>
+<th class="pb-4 px-4 font-bold">Status</th>
+<th class="pb-4 px-4 text-right font-bold">Aksi</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<tr class="group hover:bg-surface-container-lowest transition-colors border-b border-surface-container/50">
+<td class="py-5 px-4 font-semibold text-on-surface">Cuti Tahunan</td>
+<td class="py-5 px-4 text-secondary">14 Mar - 16 Mar 2024</td>
+<td class="py-5 px-4 text-secondary">3 Hari</td>
+<td class="py-5 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Disetujui
+                                            </span>
+</td>
+<td class="py-5 px-4 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container transition-colors text-outline">
+<span class="material-symbols-outlined text-lg">info</span>
+</button>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-lowest transition-colors border-b border-surface-container/50">
+<td class="py-5 px-4 font-semibold text-on-surface">Izin Sakit</td>
+<td class="py-5 px-4 text-secondary">02 Feb 2024</td>
+<td class="py-5 px-4 text-secondary">1 Hari</td>
+<td class="py-5 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Disetujui
+                                            </span>
+</td>
+<td class="py-5 px-4 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container transition-colors text-outline">
+<span class="material-symbols-outlined text-lg">info</span>
+</button>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-lowest transition-colors">
+<td class="py-5 px-4 font-semibold text-on-surface">Cuti Tahunan</td>
+<td class="py-5 px-4 text-secondary">15 Jan - 17 Jan 2024</td>
+<td class="py-5 px-4 text-secondary">3 Hari</td>
+<td class="py-5 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Disetujui
+                                            </span>
+</td>
+<td class="py-5 px-4 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container transition-colors text-outline">
+<span class="material-symbols-outlined text-lg">info</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Right: Side Utilities (30%) -->
+<div class="col-span-12 lg:col-span-4 space-y-6">
+<!-- Payslip Download Card -->
+<div class="bg-primary text-on-primary rounded-full p-8 shadow-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<h3 class="text-xl font-bold mb-2 relative z-10">Slip Gaji Bulanan</h3>
+<p class="text-primary-container text-xs mb-8 relative z-10">Akses riwayat remunerasi bulanan Anda secara aman.</p>
+<div class="space-y-4 relative z-10">
+<!-- Active/Latest Slip -->
+<div class="bg-white/10 backdrop-blur-md rounded-2xl p-4 flex items-center justify-between border border-white/10">
+<div>
+<div class="text-xs font-bold uppercase tracking-widest opacity-80">Terbaru</div>
+<div class="text-sm font-semibold">Maret 2024</div>
+</div>
+<button class="w-10 h-10 bg-white text-primary rounded-xl flex items-center justify-center hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- List of past slips -->
+<div class="space-y-3">
+<div class="flex items-center justify-between px-2">
+<div class="text-xs font-medium">Februari 2024</div>
+<button class="text-xs font-bold underline hover:text-white">Download</button>
+</div>
+<div class="flex items-center justify-between px-2">
+<div class="text-xs font-medium">Januari 2024</div>
+<button class="text-xs font-bold underline hover:text-white">Download</button>
+</div>
+<div class="flex items-center justify-between px-2">
+<div class="text-xs font-medium">Desember 2023</div>
+<button class="text-xs font-bold underline hover:text-white">Download</button>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 bg-white/20 hover:bg-white/30 rounded-xl text-xs font-bold transition-colors">
+                            Lihat Arsip Lengkap
+                        </button>
+</div>
+<!-- Policy Quick Access -->
+<div class="bg-surface-container-low rounded-full p-8">
+<h3 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant mb-6">Pedoman &amp; Kebijakan</h3>
+<div class="space-y-6">
+<a class="flex items-start gap-4 group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">description</span>
+<div>
+<div class="text-sm font-bold group-hover:text-primary transition-colors">Kebijakan Cuti 2024</div>
+<div class="text-[10px] text-outline uppercase tracking-tight mt-1">PDF • 2.4 MB</div>
+</div>
+</a>
+<a class="flex items-start gap-4 group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">medical_services</span>
+<div>
+<div class="text-sm font-bold group-hover:text-primary transition-colors">Manfaat Asuransi Kesehatan</div>
+<div class="text-[10px] text-outline uppercase tracking-tight mt-1">DOCX • 1.1 MB</div>
+</div>
+</a>
+<a class="flex items-start gap-4 group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">gavel</span>
+<div>
+<div class="text-sm font-bold group-hover:text-primary transition-colors">Kode Etik Karyawan</div>
+<div class="text-[10px] text-outline uppercase tracking-tight mt-1">PDF • 4.8 MB</div>
+</div>
+</a>
+</div>
+</div>
+<!-- HR Contact Widget -->
+<div class="bg-surface-container-lowest rounded-full p-8 border-2 border-primary/5">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 bg-secondary-container text-secondary rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<h3 class="text-sm font-bold">Butuh Bantuan?</h3>
+<p class="text-[10px] text-outline">Hubungi HR Representative Anda</p>
+</div>
+</div>
+<div class="flex items-center gap-3 mb-6">
+<img alt="HR Specialist" class="w-10 h-10 rounded-full object-cover" data-alt="portrait of a friendly professional woman smiling, representing human resources support in a modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDegOp272B-5U2qGQJmDg-mqbOZWDyEU4DNVpQXx1lhV7Trg34peCfRY3Xoc3EYI3R3VCMvgW9HiLa0v5gS_8WGXF7ekBE55Ds1MprxxwjibZUMmO2Z5C4bWjfQ0ST94-ctj1qaHnkfxgw_Gur2y2fZH3yPVAjqujMn2HUPyVqRt2xyWSJEvC10S4iLlxoGgq3GvvXOIvYucLSWYIod1cXHx3QNjr2vRtIvfiHEWh8FSJ4RA3xrAotUC3TUk9MADnYo2prGQEnvj2o"/>
+<div>
+<div class="text-xs font-bold">Siska Amalia</div>
+<div class="text-[10px] text-primary">HR Specialist - Studio A</div>
+</div>
+</div>
+<button class="w-full py-3 border border-outline/20 hover:bg-surface-container rounded-xl text-xs font-bold transition-all">
+                            Mulai Chat Konsultasi
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB for Quick Actions -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50 group">
+<span class="material-symbols-outlined text-3xl">question_answer</span>
+<span class="absolute right-20 bg-on-surface text-white px-4 py-2 rounded-xl text-xs font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl">Tanya Chatbot HR</span>
+</button>
+</body></html>

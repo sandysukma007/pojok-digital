@@ -77,4 +77,99 @@ document.addEventListener('DOMContentLoaded', () => {
             el.classList.add('appear');
         });
     }
+
+// Portfolio lightbox functionality
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxCategory = document.getElementById('lightboxCategory');
+    const lightboxClose = document.getElementById('lightboxClose');
+    const portfolioCards = document.querySelectorAll('.portfolio-card');
+    const portfolioDetailBtns = document.querySelectorAll('.portfolio-detail-btn');
+
+    const openPortfolioLightbox = (card) => {
+        if (!card) return;
+        const path = card.dataset.previewPath;
+        if (!path) return;
+
+        const imgSrc = `${path}/screen.png`;
+        const title = card.querySelector('.portfolio-title').textContent;
+        const category = card.querySelector('.portfolio-category').textContent;
+
+        lightboxImg.src = imgSrc;
+        lightboxTitle.textContent = title;
+        lightboxCategory.textContent = category;
+        lightboxModal.classList.add('active');
+    };
+
+    // Open lightbox from card click
+    portfolioCards.forEach(card => {
+        card.addEventListener('click', () => {
+            openPortfolioLightbox(card);
+        });
+    });
+
+    portfolioDetailBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const card = btn.closest('.portfolio-card');
+            openPortfolioLightbox(card);
+        });
+    });
+
+    // Close lightbox
+    lightboxClose.addEventListener('click', () => {
+        lightboxModal.classList.remove('active');
+    });
+
+    lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) {
+            lightboxModal.classList.remove('active');
+        }
+    });
+
+    // ESC key close
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightboxModal.classList.contains('active')) {
+            lightboxModal.classList.remove('active');
+        }
+    });
+
+    // 5. Portfolio Tabs (legacy - no tabs used)
+    const tabs = document.querySelectorAll('.portfolio-tab');
+    const cards = document.querySelectorAll('.portfolio-card');
+
+    if (tabs.length > 0 && cards.length > 0) {
+        // Init: Show only cards of active tab
+        const activeFilter = document.querySelector('.portfolio-tab.active').getAttribute('data-filter');
+        cards.forEach(card => {
+            if (card.getAttribute('data-category') === activeFilter || activeFilter === 'all') {
+                card.classList.remove('hide');
+            } else {
+                card.classList.add('hide');
+            }
+        });
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const filter = tab.getAttribute('data-filter');
+
+                cards.forEach(card => {
+                    if (card.getAttribute('data-category') === filter || filter === 'all') {
+                        card.classList.remove('hide');
+                        // Optional: Reset animation state so it plays again smoothly
+                        card.classList.remove('appear');
+                        setTimeout(() => card.classList.add('appear'), 50);
+                    } else {
+                        card.classList.add('hide');
+                    }
+                });
+            });
+        });
+    }
 });

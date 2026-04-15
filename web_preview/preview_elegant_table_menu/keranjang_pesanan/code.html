@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#ffe088",
+                        "surface-bright": "#fcf9f4",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-secondary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "inverse-primary": "#e9c176",
+                        "secondary-fixed": "#e4e2e1",
+                        "surface-container-high": "#ebe8e3",
+                        "surface": "#fcf9f4",
+                        "primary-fixed": "#ffdea5",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#261900",
+                        "surface-tint": "#775a19",
+                        "secondary-container": "#e4e2e1",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "primary-fixed-dim": "#e9c176",
+                        "surface-container-highest": "#e5e2dd",
+                        "primary": "#775a19",
+                        "tertiary-container": "#c5a129",
+                        "tertiary": "#735c00",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#493900",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#d1c5b4",
+                        "surface-dim": "#dcdad5",
+                        "on-tertiary-fixed": "#241a00",
+                        "outline": "#7f7667",
+                        "surface-container-low": "#f6f3ee",
+                        "on-background": "#1c1c19",
+                        "on-surface": "#1c1c19",
+                        "on-surface-variant": "#4e4639",
+                        "surface-container": "#f0ede8",
+                        "surface-variant": "#e5e2dd",
+                        "secondary": "#5f5e5e",
+                        "primary-container": "#c5a059",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f3f0eb",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "background": "#fcf9f4",
+                        "on-secondary-container": "#656464",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#31302d",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#4e3700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .premium-shadow {
+            box-shadow: 0 24px 24px -4px rgba(28, 28, 25, 0.06);
+        }
+        .metallic-gradient {
+            background: linear-gradient(135deg, #775a19 0%, #c5a059 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<header class="bg-[#fcf9f4] dark:bg-[#1c1c19] flex justify-between items-center px-6 w-full h-16 fixed top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#c5a059]" data-icon="restaurant">restaurant</span>
+<h1 class="text-xl font-bold font-noto-serif text-[#775a19] dark:text-[#c5a059]">Table 12</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[#775a19] dark:text-[#c5a059]" data-icon="info">info</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<div class="mb-10">
+<h2 class="font-headline text-4xl text-on-surface mb-2">Ringkasan Pesanan</h2>
+<p class="text-on-surface-variant font-body">Silakan periksa kembali pesanan Anda sebelum kami menyajikannya di meja.</p>
+</div>
+<section class="space-y-6">
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 premium-shadow relative overflow-hidden">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Premium Wagyu Beef Steak" class="w-full h-full object-cover" data-alt="Close-up of premium seared wagyu beef steak with sea salt and rosemary on a ceramic plate, elegant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSJd6gEhNpEHSfdb2wuXatng6GS3C1DOWeWnXzpmD8fiCsdNjk9yhpkUXDx2dc-pZsJi7Wjc_K-QQhs2xv_o74BHv5GRFlHYlP3GUsmNGk9DeLrk8lW8O3lcM4Iq97i7SxQ2e7gfoj-EU9K0TrAF53J1DxavB_v5YT0GoQM2lN0VKoe_5qVv1OtIcP4VQiHgvW6eZI1nMB2-pL3w0s00FWV3aC1IcG2rT2_tFUzHDpp2MK1E5xT1drkRzSyKswpVzPHHgjHZg7I8k"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-1">
+<div>
+<h3 class="font-headline text-xl text-on-surface">Wagyu A5 Striploin</h3>
+<p class="text-tertiary text-sm font-semibold">Chef's Choice</p>
+<p class="text-on-surface-variant text-sm mt-1">Medium Rare, Truffle Butter</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="font-headline text-xl text-primary">Rp 850.000</span>
+<div class="flex items-center gap-4 bg-surface-container-highest rounded-full px-3 py-1">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">remove</span>
+</button>
+<span class="font-bold text-on-surface">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 premium-shadow">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Dark Chocolate Souffle" class="w-full h-full object-cover" data-alt="Gourmet chocolate souffle in a ramekin with powdered sugar and a side of vanilla cream, moody dark food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiFml43D1ooLCBgVxFlB6Nu_OonXevWMj3z5tFvDUjnPv9BrURuG9RNyiSYJ1YqoEN61Qbiin4H9OQFrE0emnvdWJ8xmOqSJkUdBl6wx_1MmFlE4Kc8_8E1Gnin-9L6ZdsLL-d7L-m2_4Kf7kOIkrqZDs4lj5z_9vvrT6-oh3DdsFTZFBTnKLSUWDb3FCJqJD7WKb5lNRIYhWl4TUiTe5Tk-oNDcDJroQK5MpibHpULSgzDlYdYYdTwCNsXVdFm08axT_Dh6Jp8BE"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-1">
+<div>
+<h3 class="font-headline text-xl text-on-surface">Chocolate Lava</h3>
+<p class="text-on-surface-variant text-sm mt-1">Valrhona 70%, Vanilla Bean Ice Cream</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="font-headline text-xl text-primary">Rp 120.000</span>
+<div class="flex items-center gap-4 bg-surface-container-highest rounded-full px-3 py-1">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">remove</span>
+</button>
+<span class="font-bold text-on-surface">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 premium-shadow">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Craft Cocktail" class="w-full h-full object-cover" data-alt="Crystal glass with an orange cocktail and a single large ice cube, garnished with an orange peel, soft backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiGQK-aHyK_Co9WUVXIoOcSv2jTq6BMvbH9DNzpUts1E4VlNuTAFgAcGwiPplo7SthE1Sn1OxMX880bCPYOhGCALJbq21dFSAzLxH6uNTskB-jgmUI7PQvmBHm_ALdBZhSY-rcQlecAjvKMlOI9jsQNgtXvRvabZ3kf44iyQmt4-KLI7eiKQlvZIIHIzkJGo6P7mBX70jPN3JgiDhwotmJelfDX5KqbS6YJfAyajcGNqqeILT6bqVnw6qDVwl2LJoNubdN74Sx8vw"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-1">
+<div>
+<h3 class="font-headline text-xl text-on-surface">Negroni Classico</h3>
+<p class="text-on-surface-variant text-sm mt-1">Tanqueray No. 10, Campari, Antica Formula</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="font-headline text-xl text-primary">Rp 185.000</span>
+<div class="flex items-center gap-4 bg-surface-container-highest rounded-full px-3 py-1">
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">remove</span>
+</button>
+<span class="font-bold text-on-surface">2</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-12 space-y-4 p-6 bg-surface-container-lowest rounded-3xl premium-shadow">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body">Subtotal</span>
+<span class="font-label font-semibold">Rp 1.340.000</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body">Service (7%)</span>
+<span class="font-label font-semibold">Rp 93.800</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body">Tax (10%)</span>
+<span class="font-label font-semibold">Rp 134.000</span>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="font-headline text-2xl text-on-surface">Total</span>
+<span class="font-headline text-3xl text-primary">Rp 1.567.800</span>
+</div>
+</section>
+<div class="mt-8">
+<button class="w-full h-16 metallic-gradient text-white rounded-full font-bold text-lg shadow-xl active:scale-95 transition-transform flex items-center justify-center gap-3">
+<span>Place Order</span>
+<span class="material-symbols-outlined" data-icon="flat_ware">flatware</span>
+</button>
+<p class="text-center text-on-surface-variant text-xs mt-4 opacity-70">Pesanan akan langsung dikirim ke dapur utama.</p>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/20 dark:bg-black/20 backdrop-blur-xl rounded-t-3xl border-t border-white/10 shadow-[0_-4px_24px_-4px_rgba(28,28,25,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 hover:bg-[#f6f3ee] dark:hover:bg-[#31302d] rounded-full px-6 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#c5a059] text-white rounded-full px-6 py-2 scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 hover:bg-[#f6f3ee] dark:hover:bg-[#31302d] rounded-full px-6 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="Receipt_long">receipt_long</span>
+<span class="font-plus-jakarta-sans font-semibold text-xs mt-1">Status</span>
+</a>
+</nav>
+</body></html>
